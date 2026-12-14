@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhijeet Kumar Singh - BCA graduate portfolio">
+  <title>Abhijeet Kumar Singh | Portfolio</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#121d31;--text:#edf3ff;--muted:#a9b7ce;--accent:#62d6c5;--line:#263650}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    a{color:var(--accent);text-decoration:none}
+    .wrap{width:min(1050px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b1220ee;backdrop-filter:blur(10px)}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .brand{font-weight:800;letter-spacing:.4px}
+    nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    .hero{padding:90px 0 70px}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+    h1{font-size:clamp(2.4rem,7vw,4.7rem);line-height:1.08;margin:15px 0}
+    h1 span{color:var(--accent)}
+    .lead{max-width:680px;color:var(--muted);font-size:1.12rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border:1px solid var(--accent);border-radius:9px;font-weight:700}
+    .primary{background:var(--accent);color:#07131b}
+    section{padding:48px 0}
+    h2{font-size:1.8rem;margin:0 0 22px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:5px 10px;margin:5px 5px 0 0;border:1px solid var(--line);border-radius:30px;color:var(--muted);font-size:.88rem}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center}
+    @media(max-width:560px){header{position:static}.hero{padding:60px 0 40px}nav{align-items:flex-start}.links{gap:12px!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="brand">AKS<span style="color:var(--accent)">.</span></div>
+        <div class="links">
+          <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Project</a><a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">BCA Graduate · Entry-level</div>
+      <h1>Hi, I'm <span>Abhijeet</span><br>Kumar Singh.</h1>
+      <p class="lead">I am a BCA graduate from B.R.A. Bihar University, interested in building my skills in web development and learning through practical projects.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View my project</a>
+        <a class="btn" href="https://github.com/rajabhi012" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p class="muted">I have completed my Bachelor of Computer Applications (BCA) from B.R.A. Bihar University. I enjoy learning about technology, improving my problem-solving skills, and exploring how websites and applications work.</p>
+        <p class="muted">Location: Muzaffarpur, Bihar, India</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span>
+        <span class="tag">Python (Basics)</span><span class="tag">MS Office</span>
+        <span class="tag">HTML (Learning)</span><span class="tag">CSS (Learning)</span>
+      </div>
+      <p class="muted">Edit this section to reflect only the technologies you can explain and use confidently.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Academic Project</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Development of Net Banking System</h3>
+          <p class="muted">BCA academic project completed at R.D.S. College, Muzaffarpur, under B.R.A. Bihar University. The project focused on the concept of an online banking system.</p>
+          <p class="muted"><strong>Project type:</strong> Academic project</p>
+          <p class="muted"><strong>Technologies:</strong> To be confirmed</p>
+        </article>
+      </div>
+      <p class="muted">More projects will be added after they are built, tested, and uploaded to GitHub.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="muted">For opportunities or collaboration, connect with me on GitHub.</p>
+        <a class="btn" href="https://github.com/rajabhi012" target="_blank" rel="noopener">Visit GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Abhijeet Kumar Singh · Built with HTML and CSS</div></footer>
+</body>
+</html>
